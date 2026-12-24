@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "DocConnect",
+    "slug": "doc-connect-app",
+    "version": "1.0.0",
+    "scheme": "docconnect",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"]
+  }
+}
