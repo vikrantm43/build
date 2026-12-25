@@ -6,6 +6,19 @@
     "scheme": "docconnect",
     "orientation": "portrait",
     "userInterfaceStyle": "light",
-    "plugins": ["expo-router"]
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.docconnect.app"
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "f3717dde-ff49-453c-99c7-a1d97e9d08da"
+      }
+    }
   }
 }
