@@ -2,6 +2,7 @@
   "expo": {
     "name": "DocConnect",
     "slug": "doc-connect-app",
+    "owner": "vikrantm43s-team",
     "version": "1.0.0",
     "scheme": "docconnect",
     "orientation": "portrait",
